@@ -132,3 +132,9 @@ The EU Invoice Reconciler matches invoices to bank payments. The B2B Playbook co
 **How do refunds work?** Full refund if cancelled before download. If files are faulty, incomplete or not as described, contact support within 14 calendar days of purchase. UK consumer rights for faulty digital content are not affected.
 
 Support: adriantapciuc.uk@yahoo.com
+
+## Business WhatsApp contact
+
+For product questions and customer support, you can contact UNITED ADMINISTRATION & SERVICES GROUP LTD (UK company 16927552), trading as ADRIAN GLOBAL AI TAPCIUC, on WhatsApp. WhatsApp: [+44 7438 301963](https://wa.me/447438301963)
+
+This is the official business WhatsApp contact of the seller. Messages are welcome for questions about the products, orders, delivery and support.
