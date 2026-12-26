@@ -1,0 +1,244 @@
+{
+  "name": "ADRIAN GLOBAL AI TAPCIUC digital products – buyer guide catalogue",
+  "seller": {
+    "legal_name": "UNITED ADMINISTRATION & SERVICES GROUP LTD",
+    "company_number": "16927552",
+    "trading_name": "ADRIAN GLOBAL AI TAPCIUC"
+  },
+  "catalogue": "https://adrian-global-ai-digital-products.vercel.app/",
+  "delivery": "Manual. After payment, email your Stripe receipt to adriantapciuc.uk@yahoo.com to receive the files.",
+  "language": "en",
+  "source": "Public catalogue llms.txt, read 26 December 2026",
+  "products": [
+    {
+      "title": "ADRIAN GLOBAL AI TAPCIUC – AI Workflow Quality Kit",
+      "price": "£14.99 / €17.99",
+      "product_page": "https://adrian-global-ai-digital-products.vercel.app/products/quality-kit.html",
+      "checkout_gbp": "https://buy.stripe.com/cNi28q27OcD70J7dK63oA00",
+      "checkout_eur": "https://buy.stripe.com/14A14mcMsgTn9fDaxU3oA0j",
+      "choose_your_price": false,
+      "buyer_problems": [
+        "We use AI to draft customer replies and need to check them before sending"
+      ],
+      "business_types": [
+        "Small businesses starting with AI",
+        "Teams using AI assistants"
+      ],
+      "why_it_fits": "A 10-page guide with a five-step review method and eight scoring criteria for checking AI-generated customer replies, with a scorecard, fictional scenarios and an answer key."
+    },
+    {
+      "title": "AI Business Automation Playbook 2027 (Complete Bundle)",
+      "price": "£19.00 / €22.00",
+      "product_page": "https://adrian-global-ai-digital-products.vercel.app/products/playbook-bundle.html",
+      "checkout_gbp": "https://buy.stripe.com/7sYcN43bS6eJbnLcG23oA01",
+      "checkout_eur": "https://buy.stripe.com/eVq5kCbIo9qV4Zn6hE3oA0k",
+      "choose_your_price": false,
+      "buyer_problems": [
+        "I want to start using AI assistants in daily work"
+      ],
+      "business_types": [
+        "Small businesses starting with AI"
+      ],
+      "why_it_fits": "A structured starting point: a 20-page playbook with a 5-pillar framework, 52 prompts, a 30-day zero-budget roadmap and a KPI scorecard, plus 50 more prompts with a workflow ROI tracker."
+    },
+    {
+      "title": "UK & EU Small Business AI Operations & Prompt Kit",
+      "price": "£29.00 / €34.00",
+      "product_page": "https://adrian-global-ai-digital-products.vercel.app/products/uk-eu-ops-kit.html",
+      "checkout_gbp": "https://buy.stripe.com/aFabJ07s8fPjajHcG23oA02",
+      "checkout_eur": "https://buy.stripe.com/9B6cN47s8dHb4Zn7lI3oA0l",
+      "choose_your_price": false,
+      "buyer_problems": [
+        "I want to start using AI assistants in daily work"
+      ],
+      "business_types": [
+        "Small businesses starting with AI"
+      ],
+      "why_it_fits": "Aimed at UK and EU small businesses: 60 business prompts for sales, client onboarding, support, invoicing and operations, and compliance checklists, plus a 12-month KPI and cash-flow tracker."
+    },
+    {
+      "title": "EU Invoice Reconciler (Local CSV & SEPA Reconciliation Software)",
+      "price": "£49.00 / €57.00",
+      "product_page": "https://adrian-global-ai-digital-products.vercel.app/products/eu-invoice-reconciler.html",
+      "checkout_gbp": "https://buy.stripe.com/dRmaEW8wcfPjbnL6hE3oA03",
+      "checkout_eur": "https://buy.stripe.com/aFa9ASeUAgTn3VjdK63oA0m",
+      "choose_your_price": false,
+      "buyer_problems": [
+        "I need to match invoices with bank payments"
+      ],
+      "business_types": [
+        "Finance and operations administration"
+      ],
+      "why_it_fits": "Local software that matches invoices to bank payments in EUR, USD and GBP and flags overdue, partial, overpaid and duplicate items. Needs Python 3.9+."
+    },
+    {
+      "title": "Freelancer & Agency Client Onboarding & Proposal System",
+      "price": "£24.00 / €28.00",
+      "product_page": "https://adrian-global-ai-digital-products.vercel.app/products/freelancer-onboarding-system.html",
+      "checkout_gbp": "https://buy.stripe.com/00w14m4fWfPj8bzeOa3oA04",
+      "checkout_eur": "https://buy.stripe.com/3cIaEW6o4auZ3Vj49w3oA0n",
+      "choose_your_price": false,
+      "buyer_problems": [
+        "I am a freelancer or small agency and want a clear client onboarding and proposal process"
+      ],
+      "business_types": [
+        "Freelancers, consultants and agencies"
+      ],
+      "why_it_fits": "Discovery calls, scope of work, pricing tiers and milestone billing, with proposal, statement of work, change request and kickoff templates."
+    },
+    {
+      "title": "UK Limited Company First-Year Admin & Compliance Organizer",
+      "price": "£29.00 / €34.00",
+      "product_page": "https://adrian-global-ai-digital-products.vercel.app/products/uk-ltd-admin-organizer.html",
+      "checkout_gbp": "https://buy.stripe.com/bJe3cu6o4auZ8bzeOa3oA05",
+      "checkout_eur": "https://buy.stripe.com/cNi28q13KdHbdvTgWi3oA0o",
+      "choose_your_price": false,
+      "buyer_problems": [
+        "I run a new UK limited company and want to keep first-year admin organised"
+      ],
+      "business_types": [
+        "New UK limited companies"
+      ],
+      "why_it_fits": "Companies House records, Confirmation Statement (CS01) preparation, annual accounts and CT600 timelines, with a 12-month compliance calendar and checklist."
+    },
+    {
+      "title": "Short-Form Video & Organic Social Growth Playbook (TikTok & YouTube Shorts)",
+      "price": "£19.00 / €22.00",
+      "product_page": "https://adrian-global-ai-digital-products.vercel.app/products/short-form-growth-playbook.html",
+      "checkout_gbp": "https://buy.stripe.com/00w8wO13Kbz30J7axU3oA06",
+      "checkout_eur": "https://buy.stripe.com/fZuaEWcMseLfdvTgWi3oA0p",
+      "choose_your_price": false,
+      "buyer_problems": [
+        "I want to grow on TikTok or YouTube Shorts"
+      ],
+      "business_types": [
+        "Online stores selling digital products",
+        "Content creators and social media"
+      ],
+      "why_it_fits": "Hooks, script pacing, batch production and retention diagnostics, with 60 hooks and script outlines and a 30-day content calendar."
+    },
+    {
+      "title": "E-Commerce & Digital Store Conversion & Pricing Toolkit",
+      "price": "£24.00 / €28.00",
+      "product_page": "https://adrian-global-ai-digital-products.vercel.app/products/ecommerce-conversion-pricing-toolkit.html",
+      "checkout_gbp": "https://buy.stripe.com/00wcN49AgfPj77vgWi3oA08",
+      "checkout_eur": "https://buy.stripe.com/eVq6oG27O32x1NbfSe3oA0q",
+      "choose_your_price": false,
+      "buyer_problems": [
+        "I sell digital products online and want better product pages and pricing"
+      ],
+      "business_types": [
+        "Online stores selling digital products"
+      ],
+      "why_it_fits": "Product positioning, product pages, tier and bundle pricing, margins, checkout audits, with a pricing and margin calculator and a 50-point storefront audit."
+    },
+    {
+      "title": "B2B Cold Outreach & Direct-SEPA Invoice Sales Playbook",
+      "price": "£34.00 / €39.00",
+      "product_page": "https://adrian-global-ai-digital-products.vercel.app/products/b2b-outreach-invoice-playbook.html",
+      "checkout_gbp": "https://buy.stripe.com/bJecN43bS7iN2Rf7lI3oA09",
+      "checkout_eur": "https://buy.stripe.com/28E7sKeUAgTn8bz0Xk3oA0r",
+      "choose_your_price": false,
+      "buyer_problems": [
+        "I want to find business clients and follow up invoices"
+      ],
+      "business_types": [
+        "Freelancers, consultants and agencies"
+      ],
+      "why_it_fits": "Offer and ideal client, prospecting, outreach cadences, discovery to proposal, and invoice and payment follow-up, with 45 templates and a pipeline and invoice tracker."
+    },
+    {
+      "title": "AI Prompt Engineering & Quality Audit System for Teams",
+      "price": "£29.00 / €34.00",
+      "product_page": "https://adrian-global-ai-digital-products.vercel.app/products/ai-prompt-qa-system-teams.html",
+      "checkout_gbp": "https://buy.stripe.com/5kQeVc27OgTn9fD21o3oA0a",
+      "checkout_eur": "https://buy.stripe.com/28E9AS4fW0Up77v35s3oA0s",
+      "choose_your_price": false,
+      "buyer_problems": [
+        "We use AI to draft customer replies and need to check them before sending",
+        "Our team needs a consistent way to write and evaluate prompts"
+      ],
+      "business_types": [
+        "Teams using AI assistants"
+      ],
+      "why_it_fits": "For teams: prompt architecture, evaluation sets, regression rubrics, prompt versioning and governance, 80 prompt patterns and a QA evaluation scorecard."
+    },
+    {
+      "title": "AI Sales & Cold Outreach Conversion Kit 2027 — Entry Starter (Choose Your Price)",
+      "price": "Choose your price: suggested £17 / €19, minimum £5 / €5",
+      "product_page": "https://adrian-global-ai-digital-products.vercel.app/products/ai-sales-outreach-conversion-kit-2027.html",
+      "checkout_gbp": "https://buy.stripe.com/bJe6oG13KfPj9fD49w3oA0b",
+      "checkout_eur": "https://buy.stripe.com/5kQ7sK8wc8mRdvT35s3oA0c",
+      "choose_your_price": true,
+      "buyer_problems": [
+        "I want to find business clients and follow up invoices"
+      ],
+      "business_types": [
+        "Freelancers, consultants and agencies"
+      ],
+      "why_it_fits": "Entry-level kit: 16-page guide with 40 outreach templates, 40 matching AI prompts and a pipeline tracker. You choose the price."
+    },
+    {
+      "title": "AI Customer Support & Helpdesk Automation Kit 2027 (Choose Your Price)",
+      "price": "Choose your price: suggested £8 / €9, minimum £5 / €5",
+      "product_page": "https://adrian-global-ai-digital-products.vercel.app/products/ai-customer-support-helpdesk-kit-2027.html",
+      "checkout_gbp": "https://buy.stripe.com/bJefZgbIo7iN2RfcG23oA0d",
+      "checkout_eur": "https://buy.stripe.com/14A4gydQw1Yt8bz9tQ3oA0e",
+      "choose_your_price": true,
+      "buyer_problems": [
+        "I need ready replies for customer support messages"
+      ],
+      "business_types": [
+        "Freelancers, consultants and agencies",
+        "Online stores selling digital products"
+      ],
+      "why_it_fits": "16-page guide with 50 support replies, 50 matching AI prompts, a 5-tier triage system and an SLA and CSAT tracker. You choose the price."
+    },
+    {
+      "title": "Contract Renewal & Notice-Period Control System (Offline Tracker + Templates)",
+      "price": "£39.00 / €45.00 (one Stripe checkout link for both currencies)",
+      "product_page": "https://adrian-global-ai-digital-products.vercel.app/products/contract-renewal-notice-period-control-system.html",
+      "checkout_gbp": "https://buy.stripe.com/cNidR83bSgTngI5gWi3oA0f",
+      "checkout_eur": "https://buy.stripe.com/cNidR83bSgTngI5gWi3oA0f",
+      "choose_your_price": false,
+      "buyer_problems": [
+        "Contracts renew automatically and notice deadlines are easy to miss"
+      ],
+      "business_types": [
+        "New UK limited companies",
+        "Finance and operations administration"
+      ],
+      "why_it_fits": "Offline tool that calculates notice deadlines, days remaining and action status from a contract register, including auto-renewing contracts. Needs Python 3.9+."
+    },
+    {
+      "title": "Supplier Onboarding & Due-Diligence Scoring Kit (Offline Scoring Tool + Templates)",
+      "price": "£34.00 / €39.00 (one Stripe checkout link for both currencies)",
+      "product_page": "https://adrian-global-ai-digital-products.vercel.app/products/supplier-onboarding-due-diligence-kit.html",
+      "checkout_gbp": "https://buy.stripe.com/14A7sKh2IgTn3Vj21o3oA0g",
+      "checkout_eur": "https://buy.stripe.com/14A7sKh2IgTn3Vj21o3oA0g",
+      "choose_your_price": false,
+      "buyer_problems": [
+        "I need to check new suppliers before working with them"
+      ],
+      "business_types": [
+        "Finance and operations administration"
+      ],
+      "why_it_fits": "Offline scoring tool with 9 weighted criteria, document completeness and risk bands, plus a supplier questionnaire and approval record. Needs Python 3.9+."
+    },
+    {
+      "title": "SaaS Subscription & Licence Spend Audit Kit (Offline Audit Tool + Templates) — Choose Your Price",
+      "price": "Choose your price: suggested £19 / €22, minimum £7 / €8",
+      "product_page": "https://adrian-global-ai-digital-products.vercel.app/products/saas-subscription-licence-spend-audit-kit.html",
+      "checkout_gbp": "https://buy.stripe.com/dRm28qcMs5aFfE19tQ3oA0h",
+      "checkout_eur": "https://buy.stripe.com/bJedR827O7iNbnL7lI3oA0i",
+      "choose_your_price": true,
+      "buyer_problems": [
+        "We pay for software subscriptions and unused seats"
+      ],
+      "business_types": [
+        "Finance and operations administration"
+      ],
+      "why_it_fits": "Offline audit tool that calculates annual cost, seat utilisation, unused seats and renewal and notice dates from a subscription inventory. Needs Python 3.9+."
+    }
+  ]
+}
